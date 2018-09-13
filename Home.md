@@ -1,1 +1,1 @@
-Welcome to the plugin-amxmodx wiki!
+Plugin AMX Mod X do Sklepu SMS, który umożliwia dokonywanie zakupow z serwera.
