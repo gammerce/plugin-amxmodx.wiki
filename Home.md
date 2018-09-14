@@ -4,4 +4,5 @@ Plugin AMX Mod X do Sklepu SMS, który umożliwia dokonywanie zakupow z serwera.
 [Instrukcja](https://github.com/gammerce/plugin-amxmodx/wiki/Konfiguracja-pluginu)
 
 ## Poradniki
+* [Utworzenie usługi nadającej graczowi flagi](https://github.com/gammerce/plugin-amxmodx/wiki/Utworzenie-us%C5%82ugi-nadaj%C4%85cej-graczowi-flagi)
 * [Dodanie usługi BF2: Odznaki](https://github.com/gammerce/plugin-amxmodx/wiki/Dodanie-us%C5%82ugi-BF2:-Odznaki)
