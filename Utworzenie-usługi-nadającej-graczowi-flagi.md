@@ -18,15 +18,15 @@
 5. Wgrywamy plik na serwer i dodajemy do pliku `plugins-sklepsms.ini`
 
 6. Wchodzimy do Panelu Admina na stronie WWW, przechodzimy do zakładki Usługi i klikamy przycisk Dodaj Usługę
-    * ID - podajemy to samo id co w pluginie
-    * Nazwa - nazwa usługi
-    * Krótki opis - opis usługi, który będzie się wyświetlał na serwerze ( max: 28 znaków )
-    * Opis - skrótowy opis usługi, który będzie się wyświetlał na stronie WWW (Nie jest to pełny opis! Ten wprowadzamy w pliku *.html)
-    * Tag - wpisujemy "dni"
-    * Kolejność - podajemy liczbe, która oznacza kolejność wyświetlania na liście usług
-    * Moduł - wybieramy opcję "Dodatkowe Uprawnienia / Flagi"
-    * WEB - wybieramy, czy usługa będzie widoczna na stronie WWW
-    * Typy - wybieramy na co będzie można wykupić usługę
-    * Flagi - flagi jakie otrzyma gracz po zakupieniu usługi
+    ID - podajemy to samo id co w pluginie
+    Nazwa - nazwa usługi
+    Krótki opis - opis usługi, który będzie się wyświetlał na serwerze ( max: 28 znaków )
+    Opis - skrótowy opis usługi, który będzie się wyświetlał na stronie WWW (Nie jest to pełny opis! Ten wprowadzamy w pliku *.html)
+    Tag - wpisujemy "dni"
+    Kolejność - podajemy liczbe, która oznacza kolejność wyświetlania na liście usług
+    Moduł - wybieramy opcję "Dodatkowe Uprawnienia / Flagi"
+    WEB - wybieramy, czy usługa będzie widoczna na stronie WWW
+    Typy - wybieramy na co będzie można wykupić usługę
+    Flagi - flagi jakie otrzyma gracz po zakupieniu usługi
 
 7. Należy pamiętać, aby przejść także do zakładki 'Serwery' i uruchomić daną usługę na odpowiednich serwerach.
