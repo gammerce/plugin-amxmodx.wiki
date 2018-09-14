@@ -2,7 +2,7 @@ Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie 
 
 1.  Otwieramy kod źródłowy `bf2ranks.sma`
 2.  Nad linijką
-```
+```pawn
 public Bug_Ciche_Chodzenie(id)
 ```
 
