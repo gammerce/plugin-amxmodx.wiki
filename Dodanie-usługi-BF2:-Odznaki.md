@@ -1,4 +1,4 @@
-Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie kilku natywów do pluginu bf2ranks.
+Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie kilku natywów do pluginu [Battlefield 2](https://amxx.pl/topic/52743-battlefield-2-v200/).
 
 1. Otwieramy kod źródłowy `bf2ranks.sma`
 2. Nad linijką
