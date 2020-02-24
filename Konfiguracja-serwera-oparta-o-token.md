@@ -13,3 +13,43 @@ sklepsms_token "unikalny-token-serwera"
 Adres URL - należy podać pełny adres URL naszego sklepu np. `https://sklep.sklep-sms.pl`
 
 Token - można wygenerować w zakładce **Serwery** w ACP. Przy danym serwerze należy rozwinąć listę akcji, a następnie wybrać opcję **Wygeneruj nowy token**. Przykładowy token: `deb1431060a0241525f3734e865b2650`
+
+---
+
+Zmiany należy wprowadzić w pliku `cstrike/addons/amxmodx/configs/sklep_sms.cfg`. Poniżej znajduje się przykładowy, prawidłowo wypełniony plik konfiguracyjny:
+```
+// ----------------------------------
+// SKLEP SMS: - Plik Konfiguracyjny
+// ----------------------------------
+
+// Wlacza / Wylacza sklep
+// 1 - wlaczony
+// 0 - wylaczony
+sklepsms_on "1"
+
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu wyswietlenia menu sklepiku
+sklepsms_sklep_komenda "/sklepsms,/shopsms"
+
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu przeladowania flag wykupionych w sklepiku
+sklepsms_przeladuj_komenda "/przeladuj"
+
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, aby zobaczyc swoje aktywne uslugi
+sklepsms_uslugi_komenda "/uslugi"
+
+// Czy po uzyciu powyzszych komend wyswietla sie one w chacie
+sklepsms_ciche_komendy "0"
+
+// Wyswietlac informacje o sklepie na chacie?
+sklepsms_info "1"
+
+
+// #####################
+// ###  Dane Sklepu  ###
+// #####################
+
+// Adres URL
+sklepsms_url "https://sklep.sklep-sms.pl"
+
+// Token
+sklepsms_token "deb1431060a0241525f3734e865b2650"
+```
