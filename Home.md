@@ -1,4 +1,7 @@
-Plugin AMX Mod X do Sklepu SMS, który umożliwia dokonywanie zakupow z serwera.
+Plugin AMX Mod X do Sklepu SMS, który umożliwia dokonywanie zakupóww z serwera.
+
+## Nowości
+* [Konfiguracja serwera oparta o token](https://github.com/gammerce/plugin-amxmodx/wiki/Konfiguracja-serwera-oparta-o-token) - *2020/02/24*
 
 ## Konfiguracja
 [Instrukcja](https://github.com/gammerce/plugin-amxmodx/wiki/Konfiguracja-pluginu)
