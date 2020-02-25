@@ -27,13 +27,13 @@ Zmiany należy wprowadzić w pliku `cstrike/addons/amxmodx/configs/sklep_sms.cfg
 // 0 - wylaczony
 sklepsms_on "1"
 
-// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu wyswietlenia menu sklepiku
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu wyswietlenia menu sklepi
 sklepsms_sklep_komenda "/sklepsms,/shopsms"
 
-// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu przeladowania flag wykupionych w sklepiku
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, w celu przeladowania flag wykupionych w sklepie
 sklepsms_przeladuj_komenda "/przeladuj"
 
-// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, aby zobaczyc swoje aktywne uslugi
+// Lista komend oddzielonych przecinkiem, ktore mozna wpisac na chacie, aby zobaczyc swoje aktywne usługi
 sklepsms_uslugi_komenda "/uslugi"
 
 // Czy po uzyciu powyzszych komend wyswietla sie one w chacie
