@@ -2,6 +2,7 @@
     ```
     sklep_sms.amxx
     ```
-2. Edytujemy plik: `cstrike/addons/amxmodx/configs/sklep_sms.cfg`. Obowiązkowo zmieniamy CVARy `sklepsms_host`, `sklepsms_user`, `sklepsms_pass`, `sklepsms_db`. Są to dane do naszej bazy danych.
+2. Edytujemy plik: `cstrike/addons/amxmodx/configs/sklep_sms.cfg`.
     
-    **sklepsms_host** - podajemy tutaj IP bazy danych / strony WWW sklepu
+    `sklepsms_url` - należy podać pełny adres URL naszego sklepu np. `https://sklep.sklep-sms.pl`  
+    `sklepsms_token` - można wygenerować w zakładce **Serwery** w ACP. Przy danym serwerze należy rozwinąć listę akcji, a następnie wybrać opcję **Wygeneruj nowy token**. Przykładowy token: `deb1431060a0241525f3734e865b2650`
