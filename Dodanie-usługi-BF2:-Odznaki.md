@@ -30,7 +30,8 @@ Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie 
         return g_PlayerBadges[get_param(1)][get_param(2)];
     }
     
-    public _bf2_get_badge_name(badge_id, badge_level, Return[], len) {
+    public _bf2_get_badge_name(badge_id, badge_level, Return[], len)
+    {
         param_convert(3);
         copy(Return, len, gBadgeName[badge_id][badge_level]);        
         return;
