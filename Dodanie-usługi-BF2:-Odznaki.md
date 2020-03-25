@@ -24,7 +24,7 @@ Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie 
     
     public _bf2_get_user_badge(plugin, params)
     {
-        if(!is_user_connected(get_param(1))) {
+        if (!is_user_connected(get_param(1))) {
             return -1;
         }
             
@@ -40,7 +40,7 @@ Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie 
     
     public _bf2_set_user_badge(plugin, params)
     {
-        if(!is_user_connected(get_param(1))) {
+        if (!is_user_connected(get_param(1))) {
             return -1;
         }
             
