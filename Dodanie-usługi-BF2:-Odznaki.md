@@ -1,3 +1,4 @@
+### Modyfikacja pluginu
 Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie kilku natywów do pluginu [Battlefield 2](https://amxx.pl/topic/52743-battlefield-2-v200/).
 
 1. Otwieramy kod źródłowy `bf2ranks.sma`
@@ -50,3 +51,6 @@ Do prawidłowego funkcjonowania usługi: BF2 MOD: Odznaki wymagane jest dodanie 
 
 3. Kompilujemy.
 4. Wgrywamy plik `bf2ranks.amxx` na serwer.
+
+### Dodawanie cen
+Gracze będą mogli kupować odznaki, jeżeli dodamy ceny. Pole ilość w formularzu dodawania ceny oznacza poziom odznaki.
